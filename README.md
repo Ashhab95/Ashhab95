@@ -13,10 +13,9 @@
 
 ### About
 
-- Joining **RBC** as a Software Engineer in January 2027, after interning there on Online Banking
+- Currently at **RBC** as a Software Engineer in January 2027, after interning there on Online Banking
 - Previously at **City Bank** (data science) and **bKash** (mobile banking)
-- **McGill University**, Computer Science and Statistics with a concentration in AI, 2022 – 2026
-
+- **McGill University**, Computer Science and Statistics with a concentration in AI
 ### Selected work
 
 | Project | What it is | Built with |
