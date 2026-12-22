@@ -1,4 +1,4 @@
-### Hey, I'm Kazi
+# Hey, I'm Kazi
 
 I work in fintech and payments, helping money move faster, safer and a little smarter.
 
